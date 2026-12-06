@@ -1,0 +1,27 @@
+# Android Studio / Gradle
+.gradle/
+**/build/
+**/out/
+
+# Local machine configuration
+local.properties
+**/local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Android build outputs
+*.apk
+*.aab
+*.ap_
+
+# Signing credentials - never commit these
+*.jks
+*.keystore
+keystore.properties
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.swp
